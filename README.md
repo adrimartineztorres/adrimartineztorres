@@ -23,19 +23,20 @@ QA con experiencia en testing manual y automatizado de aplicaciones web y APIs e
 
 ## 🛠️ Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&perline=13&theme=light" alt="Tecnologías">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&perline=13&theme=light" alt="Tecnologías"><br>
+  Además: Node-RED, QMetry, Gitflow y nociones de SonarQube.
 </p>
-
-Además: Node-RED, QMetry, Gitflow y nociones de SonarQube.
 
 ### 🤖 IA aplicada al trabajo
 Uso agentes de IA a diario para analizar requisitos, generar y revisar casos de prueba, escribir y depurar código de automatización y documentar.
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)
-![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+  <img src="https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white" alt="Perplexity">
+</p>
 
 ## 💼 Experiencia
 
