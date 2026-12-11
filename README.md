@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/adrimartineztorres?tab=repositories"><img src="https://img.shields.io/badge/Proyectos-GitHub-181717?style=for-the-badge&logo=github" alt="Proyectos"></a>
-  <a href="https://adrimartineztorres.github.io/bloqueador-multiplataforma/"><img src="https://img.shields.io/badge/Web-Bloqueador-4f46e5?style=for-the-badge" alt="Web del proyecto"></a>
+  <a href="https://adrimartineztorres.github.io/bloqueador-multiplataforma/"><img src="https://img.shields.io/badge/Web-Bloqueador-6d28d9?style=for-the-badge" alt="Web del proyecto"></a>
 </p>
 
 <p align="center">🗣️ Español (nativo) · Inglés (intermedio)</p>
@@ -24,7 +24,11 @@ QA con experiencia en testing manual y automatizado de aplicaciones web y APIs e
 ## 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&perline=13&theme=light" alt="Tecnologías"><br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&perline=13&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&perline=13&theme=light">
+    <img src="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&perline=13&theme=light" alt="Tecnologías">
+  </picture><br>
   Además: Node-RED, QMetry, Gitflow y nociones de SonarQube.
 </p>
 
@@ -59,6 +63,6 @@ Extensión de Chrome (Manifest V3) que bloquea anuncios y rastreadores, salta pa
 
 **Calidad y automatización:** tests con `node --test`, CI en GitHub Actions, releases con zip, listas de filtros que se actualizan cada semana y [web en GitHub Pages](https://adrimartineztorres.github.io/bloqueador-multiplataforma/).
 
-[![Descargas](https://img.shields.io/github/downloads/adrimartineztorres/bloqueador-multiplataforma/total?label=descargas&style=for-the-badge&color=4f46e5)](https://github.com/adrimartineztorres/bloqueador-multiplataforma/releases/latest)
+[![Descargas](https://img.shields.io/github/downloads/adrimartineztorres/bloqueador-multiplataforma/total?label=descargas&style=for-the-badge&color=6d28d9)](https://github.com/adrimartineztorres/bloqueador-multiplataforma/releases/latest)
 [![Versión](https://img.shields.io/github/v/release/adrimartineztorres/bloqueador-multiplataforma?label=versi%C3%B3n&style=for-the-badge)](https://github.com/adrimartineztorres/bloqueador-multiplataforma/releases/latest)
 [![Tests](https://img.shields.io/github/actions/workflow/status/adrimartineztorres/bloqueador-multiplataforma/tests.yml?label=tests&style=for-the-badge)](https://github.com/adrimartineztorres/bloqueador-multiplataforma/actions/workflows/tests.yml)
