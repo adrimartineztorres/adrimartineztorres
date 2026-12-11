@@ -18,6 +18,7 @@ QA con experiencia en testing manual y automatizado de aplicaciones web y APIs e
 - 🔌 Pruebas de API con **Postman** (métodos HTTP, códigos de estado, errores)
 - 🧰 Mocks y simuladores para probar el frontend sin depender del backend
 - 🗄️ Verificación de datos con SQL en MySQL, PostgreSQL y MongoDB
+- 🧠 Agentes de IA (Claude, Gemini, ChatGPT, Perplexity) para acelerar el análisis y la automatización
 
 ## 🛠️ Stack
 
@@ -26,6 +27,14 @@ QA con experiencia en testing manual y automatizado de aplicaciones web y APIs e
 </p>
 
 Además: Node-RED, QMetry, Gitflow y nociones de SonarQube.
+
+### 🤖 IA aplicada al trabajo
+Uso agentes de IA a diario para analizar requisitos, generar y revisar casos de prueba, escribir y depurar código de automatización y documentar.
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white)
+![Perplexity](https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white)
 
 ## 💼 Experiencia
 
