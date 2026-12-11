@@ -4,8 +4,9 @@
 <p align="center">
   <a href="https://github.com/adrimartineztorres?tab=repositories"><img src="https://img.shields.io/badge/Proyectos-GitHub-181717?style=for-the-badge&logo=github" alt="Proyectos"></a>
   <a href="https://adrimartineztorres.github.io/bloqueador-multiplataforma/"><img src="https://img.shields.io/badge/Web-Bloqueador-4f46e5?style=for-the-badge" alt="Web del proyecto"></a>
-  <img src="https://img.shields.io/badge/Idiomas-ES%20nativo%20%C2%B7%20EN%20intermedio-2ea44f?style=for-the-badge" alt="Idiomas">
 </p>
+
+<p align="center">🗣️ Español (nativo) · Inglés (intermedio)</p>
 
 ---
 
