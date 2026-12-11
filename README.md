@@ -24,11 +24,7 @@ QA con experiencia en testing manual y automatizado de aplicaciones web y APIs e
 ## 🛠️ Stack
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&perline=13&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&perline=13&theme=light">
-    <img src="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&perline=13&theme=light" alt="Tecnologías">
-  </picture><br>
+  <img src="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&amp;perline=7&amp;theme=light" alt="Tecnologías"><br>
   Además: Node-RED, QMetry, Gitflow y nociones de SonarQube.
 </p>
 
