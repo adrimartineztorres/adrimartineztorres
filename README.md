@@ -35,12 +35,17 @@ QA con experiencia en testing manual y automatizado de aplicaciones web y APIs e
 ### 🤖 IA aplicada al trabajo
 Uso agentes de IA a diario para analizar requisitos, generar y revisar casos de prueba, escribir y depurar código de automatización y documentar.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude">
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini">
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
-  <img src="https://img.shields.io/badge/Perplexity-1FB8CD?style=for-the-badge&logo=perplexity&logoColor=white" alt="Perplexity">
-</p>
+<table align="center">
+  <tr align="center">
+    <td width="140"><img src="https://cdn.simpleicons.org/claude/D97757" width="40" height="40" alt="Claude"><br>Claude</td>
+    <td width="140"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="40" height="40" alt="Gemini"><br>Gemini</td>
+    <td width="140"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/openai-oscuro.svg">
+      <img src="assets/openai-claro.svg" width="40" height="40" alt="ChatGPT">
+    </picture><br>ChatGPT</td>
+    <td width="140"><img src="https://cdn.simpleicons.org/perplexity/1FB8CD" width="40" height="40" alt="Perplexity"><br>Perplexity</td>
+  </tr>
+</table>
 
 ## 💼 Experiencia
 
