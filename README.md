@@ -1,25 +1,53 @@
-## Hola, soy Adrián 👋
+<h1 align="center">Hola, soy Adrián 👋</h1>
+<h3 align="center">QA Automation Engineer · Playwright · Node.js · API testing</h3>
 
-**QA Automation Engineer** con experiencia en testing manual y automatizado de aplicaciones web y APIs en entornos Agile/Scrum. Me muevo entre calidad y desarrollo: me gusta detectar los fallos pronto y automatizar lo repetitivo.
+<p align="center">
+  <a href="https://github.com/adrimartineztorres?tab=repositories"><img src="https://img.shields.io/badge/Proyectos-GitHub-181717?style=for-the-badge&logo=github" alt="Proyectos"></a>
+  <a href="https://adrimartineztorres.github.io/bloqueador-multiplataforma/"><img src="https://img.shields.io/badge/Web-Bloqueador-4f46e5?style=for-the-badge" alt="Web del proyecto"></a>
+  <img src="https://img.shields.io/badge/Idiomas-ES%20nativo%20%C2%B7%20EN%20intermedio-2ea44f?style=for-the-badge" alt="Idiomas">
+</p>
 
-### Stack
-- **Automatización:** Playwright (Page Object Model), JavaScript, Node.js, Node-RED
-- **API testing:** Postman, REST, códigos de estado y manejo de errores
-- **Gestión de calidad:** Jira, QMetry, trazabilidad requisito → caso → defecto
-- **Datos:** SQL, MySQL, PostgreSQL, MongoDB
-- **Control de versiones y CI/CD:** Git/Gitflow, GitHub Actions; nociones de Jenkins, GitLab Pipelines y SonarQube
+---
 
-### Experiencia
-- **NTT DATA — QA Engineer / Automation Developer (2022–2025):** casos de prueba funcionales, de regresión, de integración y UAT; automatización E2E con Playwright; mocks y simuladores para probar el frontend sin depender del backend.
+## 👨‍💻 Sobre mí
 
-### Formación
+QA con experiencia en testing manual y automatizado de aplicaciones web y APIs en entornos **Agile/Scrum**. Me muevo entre calidad y desarrollo: detecto los fallos pronto, automatizo lo repetitivo y trabajo codo con codo con los desarrolladores.
+
+- 🧪 Funcionales, regresión, integración, sistema y UAT
+- 🤖 Automatización E2E con **Playwright** y Page Object Model
+- 🔌 Pruebas de API con **Postman** (métodos HTTP, códigos de estado, errores)
+- 🧰 Mocks y simuladores para probar el frontend sin depender del backend
+- 🗄️ Verificación de datos con SQL en MySQL, PostgreSQL y MongoDB
+
+## 🛠️ Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,nodejs,playwright,postman,git,github,githubactions,jira,mysql,postgres,mongodb,jenkins,gitlab&perline=13" alt="Tecnologías">
+</p>
+
+Además: Node-RED, QMetry, Gitflow y nociones de SonarQube.
+
+## 💼 Experiencia
+
+**NTT DATA · QA Engineer / Automation Developer** (2022 – 2025)
+- Diseñé y ejecuté casos de prueba para flujos críticos de negocio, con trazabilidad requisito → caso → evidencia → defecto en Jira y QMetry.
+- Automaticé con Playwright (JavaScript y POM) pruebas funcionales sobre flujos creados en Node-RED.
+- Desarrollé automatizaciones con Node.js y Node-RED que redujeron tareas repetitivas y adelantaron la detección de incidencias.
+- Creé simuladores, mocks e interfaces JavaScript para probar el frontend aunque el backend cayera o no estuviera disponible.
+
+## 🎓 Formación
+
+- **Bootcamp QA Makers** (2026)
+- Cursos de Software Testing, Accesibilidad Web, SQL y MySQL (2025)
 - CFGS Desarrollo de Aplicaciones Multiplataforma
-- Bootcamp QA Makers (2026), Software Testing, Accesibilidad Web, SQL y MySQL
 
-### Proyecto destacado
-**[Bloqueador Multi-Plataforma](https://github.com/adrimartineztorres/bloqueador-multiplataforma)**: extensión Chrome (MV3) que bloquea anuncios en YouTube y Twitch. Tiene tests con `node --test`, CI/CD, releases automáticas y una [página en GitHub Pages](https://adrimartineztorres.github.io/bloqueador-multiplataforma/).
+## 🚀 Proyecto destacado
+
+### [Bloqueador Multi-Plataforma](https://github.com/adrimartineztorres/bloqueador-multiplataforma)
+Extensión de Chrome (Manifest V3) que bloquea anuncios y rastreadores, salta patrocinios y oculta avisos de cookies en YouTube y Twitch.
+
+**Calidad y automatización:** tests con `node --test`, CI en GitHub Actions, releases con zip, listas de filtros que se actualizan cada semana y [web en GitHub Pages](https://adrimartineztorres.github.io/bloqueador-multiplataforma/).
 
 [![Descargas](https://img.shields.io/github/downloads/adrimartineztorres/bloqueador-multiplataforma/total?label=descargas&style=for-the-badge&color=4f46e5)](https://github.com/adrimartineztorres/bloqueador-multiplataforma/releases/latest)
-[![Última versión](https://img.shields.io/github/v/release/adrimartineztorres/bloqueador-multiplataforma?label=versi%C3%B3n&style=for-the-badge)](https://github.com/adrimartineztorres/bloqueador-multiplataforma/releases/latest)
-
-🗣️ Español (nativo) · Inglés (intermedio)
+[![Versión](https://img.shields.io/github/v/release/adrimartineztorres/bloqueador-multiplataforma?label=versi%C3%B3n&style=for-the-badge)](https://github.com/adrimartineztorres/bloqueador-multiplataforma/releases/latest)
+[![Tests](https://img.shields.io/github/actions/workflow/status/adrimartineztorres/bloqueador-multiplataforma/tests.yml?label=tests&style=for-the-badge)](https://github.com/adrimartineztorres/bloqueador-multiplataforma/actions/workflows/tests.yml)
